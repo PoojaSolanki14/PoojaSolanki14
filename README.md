@@ -80,7 +80,7 @@ Tap **Download** on your Android phone to install straight from my [APK releases
 | 📝 **Notes App** | Cloud-synced notes with colours, pins, search and guest mode | Flutter · Firestore | [Download](https://github.com/PoojaSolanki14/my-portfolio-apks/releases/download/v1.0/NotesApp.apk) | [Code](https://github.com/PoojaSolanki14/notes-app) |
 | ➗ **Math Matrix** | Brain-training maths games (learning project on an open-source base) | Flutter | [Download](https://github.com/PoojaSolanki14/my-portfolio-apks/releases/download/v1.0/MathMatrix.apk) | [Code](https://github.com/PoojaSolanki14/math-metrix) |
 
-Every app repository has a step-by-step install guide, screenshots and the APK. 🎓 Student Portal's code is private.
+Every app repository has a step-by-step install guide, screenshots, the APK and a license. 🎓 Student Portal's code is private.
 
 <sub>My app repositories are © Pooja Solanki — all rights reserved: you're welcome to look and install, but please don't copy or republish them. (Math Matrix keeps the open-source license of the project it is based on.)</sub>
 
