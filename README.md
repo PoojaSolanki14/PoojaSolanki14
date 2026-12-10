@@ -52,6 +52,13 @@ class Pooja {
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
   <img src="https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/Riverpod-0B7285?style=for-the-badge&logo=flutter&logoColor=white" />
+  <img src="https://img.shields.io/badge/ML%20Kit-4285F4?style=for-the-badge&logo=google&logoColor=white" />
+  <img src="https://img.shields.io/badge/ARCore-34A853?style=for-the-badge&logo=google&logoColor=white" />
+  <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
 </p>
 
 ---
@@ -60,18 +67,22 @@ class Pooja {
 
 Tap **Download** on your Android phone to install straight from my [APK releases](https://github.com/PoojaSolanki14/my-portfolio-apks/releases/tag/v1.0).
 
-| App | What it does | Built with | |
-|---|---|---|---|
-| 💰 **Gullak** | Family expense tracker with shared budgets | Flutter · Firebase | [Download](https://github.com/PoojaSolanki14/my-portfolio-apks/releases/download/v1.0/Gullak.apk) |
-| 📄 **PDF Magic Studio** | A full toolkit for working with PDFs | Flutter | [Download](https://github.com/PoojaSolanki14/my-portfolio-apks/releases/download/v1.0/PdfMagicStudio.apk) |
-| 🎓 **Student Portal** | Student portal app for Dr. V. R. Godhaniya I.T. College | Flutter · Firebase | [Download](https://github.com/PoojaSolanki14/my-portfolio-apks/releases/download/v1.0/StudentPortal.apk) |
-| 🗂️ **DriveScan** | Document scanner with a local library and folders | Flutter · Kotlin | [Download](https://github.com/PoojaSolanki14/my-portfolio-apks/releases/download/v1.0/DriveScan.apk) |
-| 🔕 **Silent Caller** | Silences chosen callers while still showing and logging the call | Flutter · Kotlin | [Download](https://github.com/PoojaSolanki14/my-portfolio-apks/releases/download/v1.0/SilentCaller.apk) |
-| 🌸 **Softly** | Notes, to-dos, wishlist and an encrypted password vault (AES-256-GCM) | Flutter · Firebase | [Download](https://github.com/PoojaSolanki14/my-portfolio-apks/releases/download/v1.0/Softly.apk) |
-| 🦁 **AR Kids Zoo** | Place 3D zoo animals on your floor in augmented reality | Flutter · ARCore | [Download](https://github.com/PoojaSolanki14/my-portfolio-apks/releases/download/v1.0/ARKidsZoo.apk) |
-| 🕉️ **Vedamrita** | Offline scripture reader with a Gujarati calendar and reminders | Flutter · Firebase | [Download](https://github.com/PoojaSolanki14/my-portfolio-apks/releases/download/v1.0/Vedamrita.apk) |
-| 📝 **Notes App** | Cloud notes with Firebase sign-in | Flutter · Firestore | [Download](https://github.com/PoojaSolanki14/my-portfolio-apks/releases/download/v1.0/NotesApp.apk) |
-| ➗ **Math Matrix** | Brain-training maths games (learning project on an open-source base) | Flutter | [Download](https://github.com/PoojaSolanki14/my-portfolio-apks/releases/download/v1.0/MathMatrix.apk) |
+| App | What it does | Built with | Install | Code |
+|---|---|---|---|---|
+| 💰 **Gullak** | Family expense tracker with shared budgets | Flutter · Firebase | [Download](https://github.com/PoojaSolanki14/my-portfolio-apks/releases/download/v1.0/Gullak.apk) | [Code](https://github.com/PoojaSolanki14/family_expense) |
+| 📄 **PDF Magic Studio** | A full toolkit for working with PDFs | Flutter | [Download](https://github.com/PoojaSolanki14/my-portfolio-apks/releases/download/v1.0/PdfMagicStudio.apk) | [Code](https://github.com/PoojaSolanki14/pdfmagicstudio) |
+| 🎓 **Student Portal** | Student portal app for Dr. V. R. Godhaniya I.T. College | Flutter · Firebase | [Download](https://github.com/PoojaSolanki14/my-portfolio-apks/releases/download/v1.0/StudentPortal.apk) | Private |
+| 🗂️ **DriveScan** | Document scanner with a local library and folders | Flutter · Kotlin | [Download](https://github.com/PoojaSolanki14/my-portfolio-apks/releases/download/v1.0/DriveScan.apk) | [Code](https://github.com/PoojaSolanki14/DriveScan) |
+| 🔕 **Silent Caller** | Silences chosen callers while still showing and logging the call | Flutter · Kotlin | [Download](https://github.com/PoojaSolanki14/my-portfolio-apks/releases/download/v1.0/SilentCaller.apk) | [Code](https://github.com/PoojaSolanki14/silent_caller) |
+| 🌸 **Softly** | Notes, to-dos, wishlist and an encrypted password vault (AES-256-GCM) | Flutter · Firebase | [Download](https://github.com/PoojaSolanki14/my-portfolio-apks/releases/download/v1.0/Softly.apk) | [Code](https://github.com/PoojaSolanki14/softly) |
+| 🦁 **AR Kids Zoo** | Place 3D zoo animals on your floor in augmented reality | Flutter · ARCore | [Download](https://github.com/PoojaSolanki14/my-portfolio-apks/releases/download/v1.0/ARKidsZoo.apk) | [Code](https://github.com/PoojaSolanki14/ar-kids-zoo-flutter) |
+| 🕉️ **Vedamrita** | Offline scripture reader with a Gujarati calendar and reminders | Flutter · Firebase | [Download](https://github.com/PoojaSolanki14/my-portfolio-apks/releases/download/v1.0/Vedamrita.apk) | [Code](https://github.com/PoojaSolanki14/Vedamrita) |
+| 📝 **Notes App** | Cloud notes with Firebase sign-in | Flutter · Firestore | [Download](https://github.com/PoojaSolanki14/my-portfolio-apks/releases/download/v1.0/NotesApp.apk) | [Code](https://github.com/PoojaSolanki14/notes-app) |
+| ➗ **Math Matrix** | Brain-training maths games (learning project on an open-source base) | Flutter | [Download](https://github.com/PoojaSolanki14/my-portfolio-apks/releases/download/v1.0/MathMatrix.apk) | [Code](https://github.com/PoojaSolanki14/math-metrix) |
+
+Every app repository has a step-by-step install guide, screenshots and the APK. 🎓 Student Portal's code is private.
+
+<sub>My app repositories are © Pooja Solanki — all rights reserved: you're welcome to look and install, but please don't copy or republish them. (Math Matrix keeps the open-source license of the project it is based on.)</sub>
 
 <sub>Earlier work: Flutter Chat App (Firebase + Google Auth) · Taxi Booking App (live route tracking).</sub>
 
@@ -85,6 +96,10 @@ Tap **Download** on your Android phone to install straight from my [APK releases
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PoojaSolanki14&layout=compact&theme=radical&hide_border=true" />
 
 <img src="https://streak-stats.demolab.com?user=PoojaSolanki14&theme=radical&hide_border=true" />
+
+<br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=PoojaSolanki14&theme=radical&no-frame=true&no-bg=true&margin-w=6&row=1" />
 
 </div>
 
