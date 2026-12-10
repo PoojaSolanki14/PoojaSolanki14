@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3200&pause=900&color=D64B7A&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Pooja+Solanki+%F0%9F%91%8B;Flutter+%C2%B7+Dart+%C2%B7+Firebase+Developer;I+ship+real+apps%2C+not+just+demos;Open+to+work+%E2%80%94+let's+build+something" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3200&pause=900&color=D64B7A&center=true&vCenter=true&width=700&lines=Namaste+%F0%9F%99%8F+I%27m+Pooja+Solanki;%E0%AA%A8%E0%AA%AE%E0%AA%B8%E0%AB%8D%E0%AA%A4%E0%AB%87+%F0%9F%99%8F+I%27m+Pooja+Solanki;%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87+%F0%9F%99%8F+I%27m+Pooja+Solanki;Flutter+%C2%B7+Dart+%C2%B7+Firebase+Developer;I+ship+real+apps%2C+not+just+demos;Open+to+work+%E2%80%94+let's+build+something" alt="Typing intro" />
 
 <br/>
 
@@ -14,6 +14,30 @@
 [**🌐 Live Portfolio**](https://pooja-solanki-portfolio.web.app) &nbsp;•&nbsp;
 [**📲 Download My Apps**](https://github.com/PoojaSolanki14/my-portfolio-apks/releases/tag/v1.0) &nbsp;•&nbsp;
 [**💼 LinkedIn**](https://www.linkedin.com/in/pooja-solanki-213690233/)
+
+</div>
+
+---
+
+## 📱 My apps at a glance
+
+<div align="center">
+
+<table>
+<tr><td align="center"><a href="https://github.com/PoojaSolanki14/family_expense"><img src="assets/apps/gullak.webp" width="140" alt="Gullak screenshot" /><br/><b>Gullak</b></a></td><td align="center"><a href="https://github.com/PoojaSolanki14/pdfmagicstudio"><img src="assets/apps/pdfmagicstudio.webp" width="140" alt="PDF Magic Studio screenshot" /><br/><b>PDF Magic Studio</b></a></td><td align="center"><a href="https://github.com/PoojaSolanki14/softly"><img src="assets/apps/softly.webp" width="140" alt="Softly screenshot" /><br/><b>Softly</b></a></td><td align="center"><a href="https://github.com/PoojaSolanki14/silent_caller"><img src="assets/apps/silent_caller.webp" width="140" alt="Silent Caller screenshot" /><br/><b>Silent Caller</b></a></td><td align="center"><a href="https://github.com/PoojaSolanki14/ar-kids-zoo-flutter"><img src="assets/apps/ar_kids_zoo.webp" width="140" alt="AR Kids Zoo screenshot" /><br/><b>AR Kids Zoo</b></a></td></tr>
+<tr><td align="center"><a href="https://github.com/PoojaSolanki14/Vedamrita"><img src="assets/apps/vedamrita.webp" width="140" alt="Vedamrita screenshot" /><br/><b>Vedamrita</b></a></td><td align="center"><a href="https://github.com/PoojaSolanki14/my-portfolio-apks/releases/download/v1.0/StudentPortal.apk"><img src="assets/apps/student_portal.webp" width="140" alt="Student Portal screenshot" /><br/><b>Student Portal</b></a></td><td align="center"><a href="https://github.com/PoojaSolanki14/DriveScan"><img src="assets/apps/drivescan.webp" width="140" alt="DriveScan screenshot" /><br/><b>DriveScan</b></a></td><td align="center"><a href="https://github.com/PoojaSolanki14/notes-app"><img src="assets/apps/notes_app.webp" width="140" alt="Notes App screenshot" /><br/><b>Notes App</b></a></td><td align="center"><a href="https://github.com/PoojaSolanki14/math-metrix"><img src="assets/apps/math_matrix.webp" width="140" alt="Math Matrix screenshot" /><br/><b>Math Matrix</b></a></td></tr>
+</table>
+
+<sub>Tap an app to open its code, screenshots and install guide.</sub>
+
+<br/><br/>
+
+<table>
+<tr>
+<td align="center"><a href="https://pooja-solanki-portfolio.web.app"><img src="assets/portfolio-qr.png" width="130" alt="QR code to Pooja Solanki's portfolio" /></a></td>
+<td><b>📲 Scan to try my apps on your phone</b><br/>Opens my portfolio. Every app has a<br/>one-tap <b>Download APK</b> button and a full write-up.</td>
+</tr>
+</table>
 
 </div>
 
