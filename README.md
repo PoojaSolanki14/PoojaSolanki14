@@ -70,7 +70,7 @@ Tap **Download** on your Android phone to install straight from my [APK releases
 | App | What it does | Built with | Install | Code |
 |---|---|---|---|---|
 | 💰 **Gullak** | Real-time shared family expense tracker with budgets and reminders | Flutter · Firebase | [Download](https://github.com/PoojaSolanki14/my-portfolio-apks/releases/download/v1.0/Gullak.apk) | [Code](https://github.com/PoojaSolanki14/family_expense) |
-| 📄 **PDF Magic Studio** | A full toolkit for working with PDFs | Flutter | [Download](https://github.com/PoojaSolanki14/my-portfolio-apks/releases/download/v1.0/PdfMagicStudio.apk) | [Code](https://github.com/PoojaSolanki14/pdfmagicstudio) |
+| 📄 **PDF Magic Studio** | 40+ PDF tools: merge, split, compress, convert, scan with OCR, sign | Flutter | [Download](https://github.com/PoojaSolanki14/my-portfolio-apks/releases/download/v1.0/PdfMagicStudio.apk) | [Code](https://github.com/PoojaSolanki14/pdfmagicstudio) |
 | 🎓 **Student Portal** | Student portal app for Dr. V. R. Godhaniya I.T. College | Flutter · Firebase | [Download](https://github.com/PoojaSolanki14/my-portfolio-apks/releases/download/v1.0/StudentPortal.apk) | Private |
 | 🗂️ **DriveScan** | Document scanner with encrypted storage and Google Drive upload | Flutter · Kotlin | [Download](https://github.com/PoojaSolanki14/my-portfolio-apks/releases/download/v1.0/DriveScan.apk) | [Code](https://github.com/PoojaSolanki14/DriveScan) |
 | 🔕 **Silent Caller** | Silences chosen callers while still showing and logging the call | Flutter · Kotlin | [Download](https://github.com/PoojaSolanki14/my-portfolio-apks/releases/download/v1.0/SilentCaller.apk) | [Code](https://github.com/PoojaSolanki14/silent_caller) |
